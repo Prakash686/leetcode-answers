@@ -54,4 +54,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/Prakash686/leetcode-answers/tree/master/0584-find-customer-referee) |
 | [0596-classes-with-at-least-5-students](https://github.com/Prakash686/leetcode-answers/tree/master/0596-classes-with-at-least-5-students) |
 | [0607-sales-person](https://github.com/Prakash686/leetcode-answers/tree/master/0607-sales-person) |
+| [0620-not-boring-movies](https://github.com/Prakash686/leetcode-answers/tree/master/0620-not-boring-movies) |
 <!---LeetCode Topics End-->
